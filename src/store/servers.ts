@@ -182,6 +182,18 @@ export const servers: IServer[] = [
       PersistShines : { Enabled: true },
     },
   },
+  {
+    name     : 'liq5',
+    link     : 'https://liq5.smoo.it',
+    server   : { host: 'liq5.smoo.it', ip: '147.93.132.21' },
+    location : { flag: 'us', name: 'US-Central' },
+    settings : {
+      Server        : { MaxPlayers: 8 },
+      Scenario      : { MergeEnabled: true },
+      Shines        : { Enabled: true },
+      PersistShines : { Enabled: true },
+    },
+  },
 ].map((s: IServer) => {
   s.server.state = null
   return s
