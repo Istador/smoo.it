@@ -1,33 +1,7 @@
-export type TState = 'loading' | 'offline' | 'online' | 'unknown' | 'dead'
-
 export interface IHost {
   host?  : string
   ip?    : string
   port?  : number
-  state? : TState | null
-}
-
-export interface ICostume {
-  Cap  : string
-  Body : string
-}
-
-export const enum GameMode {
-  None = -1,
-  Legacy = 0,
-  HideAndSeek = 1,
-  Sardines = 2,
-  FreezeTag = 3,
-}
-
-export interface IPlayer {
-  Name?     : string
-  GameMode? : GameMode | number
-  Kingdom?  : string
-  Stage?    : string
-  Capture?  : string
-  Costume?  : ICostume
-  Tagged?   : boolean
 }
 
 export interface ISettings {

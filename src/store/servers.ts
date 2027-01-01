@@ -194,7 +194,4 @@ export const servers: IServer[] = [
       PersistShines : { Enabled: true },
     },
   },
-].map((s: IServer) => {
-  s.server.state = null
-  return s
-})
+]

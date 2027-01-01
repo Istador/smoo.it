@@ -8,7 +8,6 @@ Vue.use(Vuex)
 const vuexLocal = new VuexPersistence<unknown>({
   modules: [
     'dark-mode',
-    'servers',
   ],
 })
 

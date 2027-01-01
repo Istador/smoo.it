@@ -4,7 +4,7 @@ const customBtns = [ 'ZL', 'L', 'ZR', 'R', 'A', 'B', 'X', 'Y' ]
 type TBtn = 'ZL' | 'L' | 'ZR' | 'R' | 'A' | 'B' | 'X' | 'Y' | 'DUp' | 'DDown' | 'DLeft' | 'DRight'
 
 @Component({})
-export default class Servers extends Vue {
+export default class SmooBtn extends Vue {
   private get btn () : TBtn|null {
     if (this.ZL) { return 'ZL' }
     if (this.L) { return 'L' }
